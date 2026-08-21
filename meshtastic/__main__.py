@@ -1171,7 +1171,7 @@ def onConnected(interface):
                 print("A tunnel can only be created using the local node.")
                 return
             # pylint: disable=C0415
-            from . import tunnel
+            import meshtastic.tunnel as tunnel
 
             # Even if others said we could close, stay open if the user asked for a tunnel
             closeNow = False
